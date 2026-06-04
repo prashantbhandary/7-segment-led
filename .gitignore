@@ -7,5 +7,11 @@
 fp-info-cache
 *-backups/
 
+# Firmware (managed separately)
+firmware/
+
+# VS Code
+.history/
+
 # macOS
 .DS_Store
