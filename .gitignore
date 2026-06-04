@@ -1,0 +1,11 @@
+# KiCad
+*.000
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.pro.bak
+fp-info-cache
+*-backups/
+
+# macOS
+.DS_Store

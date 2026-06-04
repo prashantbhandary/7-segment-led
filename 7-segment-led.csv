@@ -1,0 +1,8 @@
+"Reference","Qty","Value","DNP","MPN","Footprint"
+"D1,D2,D3,D4,D5,D6,D7,D8,D9,D10,D11,D12,D13,D14,D15,D16,D17,D18,D19,D20,D21,D22,D23,D24,D25,D26,D27,D28,D29,D30,D31,D32,D33,D34,D35,D36,D37,D38,D39,D40,D41,D42,D43,D44,D45,D46,D47,D48,D49,D50,D51,D52,D53,D54,D55,D56,D57,D58,D59,D60","60","LED","","LS R976-NR-1","LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+"J1","1","Conn_01x10_Pin","DNP","","Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical"
+"J2","1","Conn_01x02_Pin","DNP","","Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+"J3","1","Conn_01x04_Pin","DNP","","Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+"R1,R2,R3,R4","4","1K","","KTR10EZPF1001","Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+"R5,R6,R7,R8,R9,R10,R11,R12","8","220","","RS-05K2200FT","Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+"Q1,Q2,Q3,Q4","4","BC847","","BC847","Package_TO_SOT_SMD:SOT-23"
