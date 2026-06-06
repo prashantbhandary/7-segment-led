@@ -15,3 +15,9 @@ firmware/
 
 # macOS
 .DS_Store
+
+# KiCad & KiForge patterns added by KiForge
+kiforge/
+*.lck
+*.tmp
+_autosave-*
