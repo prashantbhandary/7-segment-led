@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the accompanying report below."
+title: "7-segment-led"
+type: software
+authors:
+  - family-names: "Bhandari"
+    given-names: "Prashant"
+    email: "santhprashant@gmail.com"
+repository-code: "https://github.com/prashantbhandary/7-segment-led"
+url: "https://bhandari-prashant.com.np/publications"
+date-released: "2026-06-01"
+preferred-citation:
+  type: report
+  title: "A Large 4-Digit Seven-Segment Display from 60 Discrete SMD LEDs, Multiplexed by an ESP32: Design Note"
+  authors:
+    - family-names: "Bhandari"
+      given-names: "Prashant"
+      email: "santhprashant@gmail.com"
+  institution:
+    name: "IOE Pashchimanchal Campus, Tribhuvan University"
+  year: 2026
+  month: 6
+  url: "https://bhandari-prashant.com.np/publications"

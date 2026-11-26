@@ -2,6 +2,10 @@
 
 A 4-digit multiplexed 7-segment LED display PCB designed in KiCad.
 
+## Paper
+This project is described in a technical report:
+**A Large 4-Digit Seven-Segment Display from 60 Discrete SMD LEDs, Multiplexed by an ESP32: Design Note** — **Prashant Bhandari**, 2026. [Read the paper](https://bhandari-prashant.com.np/publications)
+
 ## Preview
 
 | Schematic | PCB Layout | 3D View |
